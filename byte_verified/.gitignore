@@ -1,0 +1,26 @@
+# Track only Lean 4 source code and Lake project configuration in byte_verified/
+# Ignore build caches, reports, raw hex dumps, and non-code files
+
+# Lake / Lean 4 build artifacts
+.lake/
+build/
+*.olean
+*.ilean
+*.trace
+*.hash
+*.c
+*.o
+
+# Reports, docs, ledgers, and raw bytecode dumps
+reports/
+*.md
+*.html
+*.hex
+*.log
+*.json
+!**/lake-manifest.json
+
+# OS / Editor
+.DS_Store
+*.swp
+*~
